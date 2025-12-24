@@ -41,7 +41,7 @@ public final class SimaVideoCallCoordinator: CoreCoordinator {
     }
 }
 
-extension SimaVideoCallCoordinator: SimaVideoCallRoutingInterface {
+extension SimaVideoCallCoordinator: @preconcurrency SimaVideoCallRoutingInterface {
     public func didEnd(with result: Result<Void, ErrorEntity>) {
         switch result {
         case .success:

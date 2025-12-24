@@ -10,6 +10,51 @@
       }
     },
     {
+      "identity" : "ios-rbcommon",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/RabitaBank/iOS-RBCommon.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "ca42dde69516b8b72a5368c06b000bc96bf6f579"
+      }
+    },
+    {
+      "identity" : "ios-rbdata",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/RabitaBank/iOS-RBData.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "5cff6668777903493b7b9371660e6381ff5b4fdf"
+      }
+    },
+    {
+      "identity" : "ios-rbdomain",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/RabitaBank/iOS-RBDomain.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "4c39dde2c9f0922ac1c06e5a77e5abdf0af1f30b"
+      }
+    },
+    {
+      "identity" : "ios-rbnetworking",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/RabitaBank/iOS-RBNetworking.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "58900359e566965898786109470a49a7b358db5e"
+      }
+    },
+    {
+      "identity" : "ios-rbuikit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/RabitaBank/iOS-RBUIKit.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "c330aaf6cbaa4b21fd09bc332677fad6cfa36373"
+      }
+    },
+    {
       "identity" : "jitsi-meet-ios-sdk-releases",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/jitsi/jitsi-meet-ios-sdk-releases.git",
@@ -25,6 +70,42 @@
       "state" : {
         "revision" : "0d60654eeefd5d7d2bef3835804892c40225e8b2",
         "version" : "1.5.0"
+      }
+    },
+    {
+      "identity" : "lottie-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/airbnb/lottie-ios.git",
+      "state" : {
+        "revision" : "047aa81b77adcbf583a966dfef620d17650cc656",
+        "version" : "4.5.1"
+      }
+    },
+    {
+      "identity" : "panmodal",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/slackhq/PanModal",
+      "state" : {
+        "revision" : "b012aecb6b67a8e46369227f893c12544846613f",
+        "version" : "1.2.7"
+      }
+    },
+    {
+      "identity" : "sdwebimage",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SDWebImage/SDWebImage.git",
+      "state" : {
+        "revision" : "36e79ba485e9bb4d3cd4e3318908866dac5e7b51",
+        "version" : "5.21.5"
+      }
+    },
+    {
+      "identity" : "sdwebimagesvgcoder",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SDWebImage/SDWebImageSVGCoder.git",
+      "state" : {
+        "revision" : "85b5d58ad02c207c496fa34426dc6560d6ae32f0",
+        "version" : "1.8.0"
       }
     },
     {
